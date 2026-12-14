@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Humanshi - Web Developer Portfolio</title>
+    <meta name="description"
+        content="Explore web development projects by Humanshi, including Expense Manager Web App, TasteRoute, and BookNest Library.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="home.html">Humanshi</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="project.html">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <section class="about-header py-5">
+            <div class="container text-center">
+                <span class="badge badge-tech px-3 py-2 mb-3">Portfolio Showcase</span>
+                <h1 class="display-5 fw-bold mb-3">My <span class="brand-accent">Projects</span></h1>
+                <p class="lead text-secondary mx-auto mb-4" style="max-width: 650px;">
+                    Here are the web applications and responsive websites I have built using frontend and backend
+                    technologies.
+                </p>
+
+
+                <div class="d-flex flex-wrap justify-content-center gap-2" id="project-filters">
+                    <button type="button" class="btn btn-primary-custom btn-sm px-3 filter-btn active"
+                        data-filter="all">All Projects</button>
+                    <button type="button" class="btn btn-outline-dark btn-sm px-3 filter-btn"
+                        data-filter="fullstack">Full-Stack (PHP/MySQL)</button>
+                    <button type="button" class="btn btn-outline-dark btn-sm px-3 filter-btn"
+                        data-filter="frontend">Frontend</button>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-4" id="projects-grid">
+
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="fullstack">
+                        <div class="card card-hover h-100 overflow-hidden">
+                            <div
+                                class="project-banner banner-teal d-flex align-items-center justify-content-center text-white">
+                                <div class="text-center">
+                                    <i class="bi bi-wallet2 fs-1"></i>
+                                    <div class="fw-bold mt-1">Expense Manager</div>
+                                </div>
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="badge badge-tech">Full-Stack App</span>
+                                    <small class="text-secondary">2026</small>
+                                </div>
+                                <h2 class="h5 card-title fw-bold">Expense Manager Web App</h2>
+                                <p class="card-text text-secondary small mb-3">
+                                    A responsive personal finance web application with budget setup, currency selection,
+                                    transaction tracking, category reports, and saving goals.
+                                </p>
+                                <ul class="list-unstyled small text-secondary mb-3">
+                                    <li><i class="bi bi-check2 icon-accent me-1"></i>PHP &amp; MySQL CRUD backend</li>
+                                    <li><i class="bi bi-check2 icon-accent me-1"></i>Mobile-friendly bottom navigation
+                                    </li>
+                                </ul>
+                                <div class="mb-3">
+                                    <span class="badge badge-tech">HTML5</span>
+                                    <span class="badge badge-tech">Bootstrap</span>
+                                    <span class="badge badge-tech">JavaScript</span>
+                                    <span class="badge badge-tech">PHP</span>
+                                    <span class="badge badge-tech">MySQL</span>
+                                </div>
+                                <div class="mt-auto d-flex gap-2 pt-2 border-top">
+                                    <a href="https://github.com/humanshirajput-dev/Expense-Manager-Website"
+                                        target="_blank" rel="noopener noreferrer"
+                                        class="btn btn-primary-custom btn-sm flex-fill">
+                                        <i class="bi bi-github me-1"></i>Source Code
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="frontend">
+                        <div class="card card-hover h-100 overflow-hidden">
+                            <div
+                                class="project-banner banner-emerald d-flex align-items-center justify-content-center text-white">
+                                <div class="text-center">
+                                    <i class="bi bi-geo-alt fs-1"></i>
+                                    <div class="fw-bold mt-1">TasteRoute</div>
+                                </div>
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="badge badge-tech">Frontend Website</span>
+                                    <small class="text-secondary">2026</small>
+                                </div>
+                                <h2 class="h5 card-title fw-bold">TasteRoute Discovery</h2>
+                                <p class="card-text text-secondary small mb-3">
+                                    Multi-page restaurant and café discovery website featuring dedicated pages for Home,
+                                    About, Restaurants, and Cafés with Google Maps directions.
+                                </p>
+                                <ul class="list-unstyled small text-secondary mb-3">
+                                    <li><i class="bi bi-check2 icon-accent me-1"></i>Google Maps navigation integration
+                                    </li>
+                                    <li><i class="bi bi-check2 icon-accent me-1"></i>Hosted live on GitHub Pages</li>
+                                </ul>
+                                <div class="mb-3">
+                                    <span class="badge badge-tech">HTML5</span>
+                                    <span class="badge badge-tech">CSS3</span>
+                                    <span class="badge badge-tech">Bootstrap</span>
+                                    <span class="badge badge-tech">JavaScript</span>
+                                    <span class="badge badge-tech">GitHub Pages</span>
+                                </div>
+                                <div class="mt-auto d-flex gap-2 pt-2 border-top">
+                                    <a href="https://humanshirajput-dev.github.io/restaurant-cafe-website/"
+                                        target="_blank" rel="noopener noreferrer"
+                                        class="btn btn-primary-custom btn-sm flex-fill">
+                                        <i class="bi bi-box-arrow-up-right me-1"></i>Live Demo
+                                    </a>
+                                    <a href="https://github.com/humanshirajput-dev/restaurant-cafe-website"
+                                        target="_blank" rel="noopener noreferrer"
+                                        class="btn btn-outline-dark btn-sm flex-fill">
+                                        <i class="bi bi-github me-1"></i>Code
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="frontend">
+                        <div class="card card-hover h-100 overflow-hidden">
+                            <div
+                                class="project-banner banner-slate d-flex align-items-center justify-content-center text-white">
+                                <div class="text-center">
+                                    <i class="bi bi-book fs-1"></i>
+                                    <div class="fw-bold mt-1">BookNest</div>
+                                </div>
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="badge badge-tech">Frontend Prototype</span>
+                                    <small class="text-secondary">2026</small>
+                                </div>
+                                <h2 class="h5 card-title fw-bold">BookNest Library Website</h2>
+                                <p class="card-text text-secondary small mb-3">
+                                    A clean, multi-page library website prototype designed with structured book
+                                    categories, an about overview, and membership plan layouts.
+                                </p>
+                                <ul class="list-unstyled small text-secondary mb-3">
+                                    <li><i class="bi bi-check2 icon-accent me-1"></i>4 structured responsive pages</li>
+                                    <li><i class="bi bi-check2 icon-accent me-1"></i>Clean Bootstrap grid &amp; cards
+                                    </li>
+                                </ul>
+                                <div class="mb-3">
+                                    <span class="badge badge-tech">HTML5</span>
+                                    <span class="badge badge-tech">CSS3</span>
+                                    <span class="badge badge-tech">Bootstrap</span>
+                                    <span class="badge badge-tech">javascript</span>
+                                </div>
+                                <div class="mt-auto d-flex gap-2 pt-2 border-top">
+                                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer"
+                                        class="btn btn-primary-custom btn-sm flex-fill">
+                                        <i class="bi bi-github me-1"></i>Source Code
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="py-4 text-center">
+        <div class="container">
+            <p class="mb-2">&copy; <span id="year">2026</span> Humanshi. All Rights Reserved.</p>
+            <div>
+                <a href="https://github.com/humanshirajput-dev" target="_blank" rel="noopener noreferrer"
+                    class="text-light me-3 text-decoration-none"><i class="bi bi-github"></i> GitHub</a>
+                <a href="https://www.linkedin.com/in/humanshi-rawat-68214b39b" target="_blank" rel="noopener noreferrer"
+                    class="text-light text-decoration-none"><i class="bi bi-linkedin"></i> LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const projectItems = document.querySelectorAll(".project-item");
+
+        filterButtons.forEach((btn) => {
+            btn.addEventListener("click", () => {
+                filterButtons.forEach((b) => {
+                    b.classList.remove("btn-primary-custom", "active");
+                    b.classList.add("btn-outline-dark");
+                });
+                btn.classList.remove("btn-outline-dark");
+                btn.classList.add("btn-primary-custom", "active");
+
+                const filterValue = btn.getAttribute("data-filter");
+
+                projectItems.forEach((item) => {
+                    if (filterValue === "all" || item.getAttribute("data-category") === filterValue) {
+                        item.style.display = "block";
+                    } else {
+                        item.style.display = "none";
+                    }
+                });
+            });
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
